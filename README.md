@@ -22,6 +22,7 @@ This repository contains lead sheets, sheet music, and educational music resourc
 - The Super Supper!
 - Step by Step
 - Baby Jesus Makes me Warm
+- Kindness Comes Back Around
 
 More scores will be added over time.
 
