@@ -24,6 +24,7 @@ This repository contains lead sheets, sheet music, and educational music resourc
 - Baby Jesus Makes me Warm
 - Kindness Comes Back Around
 - Jesus Walks With Me_Piano Solo
+- Wonders
 
 More scores will be added over time.
 
